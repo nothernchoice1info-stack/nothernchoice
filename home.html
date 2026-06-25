@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>NorthernChoice - Home</title>
+<meta charset="UTF-8">
+<meta name="author" content="IML254 Group Project">
+<meta name="description" content="NorthernChoice - Malls & Hypermarkets in Kedah & Penang">
+<meta name="keywords" content="NorthernChoice, malls, hypermarkets, Kedah, Penang, shopping, Malaysia">
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+<div class="navbar">
+<div class="nav-brand">
+<span>NORTHERN<span class="highlight">CHOICE</span></span>
+</div>
+
+<div class="nav-links">
+<a href="home.html">HOME</a>
+<a href="about.html">ABOUT US</a>
+
+<div class="dropdown">
+<a class="dropbtn">PENANG MALLS</a>
+
+<div class="dropdown-content">
+<a href="1stav.html">1st Avenue</a>
+<a href="prangin.html">Prangin Mall</a>
+<a href="gurney.html">Gurney Paragon Mall</a>
+<a href="jaya.html">Jaya Grocer</a>
+<a href="mydin.html">Mydin Penang</a>
+</div>
+</div>
+
+<div class="dropdown">
+<a class="dropbtn">KEDAH MALLS</a>
+
+<div class="dropdown-content">
+<a href="central.html">Central Square</a>
+<a href="aman.html">Aman Central</a>
+<a href="village.html">Village Mall</a>
+<a href="cmart.html">CMart</a>
+<a href="amanjaya.html">Amanjaya</a>
+</div>
+</div>
+
+<a href="feedback.html">FEEDBACK</a>
+<a href="group.html">GROUP MEMBERS</a>
+</div>
+
+<div class="search-container">
+<input type="text" id="searchInput" placeholder="Search mall...">
+<button onclick="searchMalls()">Search</button>
+</div>
+</div>
+
+<div class="hero">
+<div class="hero-text">
+<img src="images/banner.png" alt="NorthernChoice Banner">
+</div>
+</div>
+
+<div class="container">
+<div class="about-section">
+<h2>About NorthernChoice</h2>
+<p>
+<strong>NorthernChoice</strong> is a leading retail management and
+marketing company dedicated to promoting the best shopping experiences in Kedah and Penang.
+We partner with top malls and hypermarkets to provide consumers with comprehensive
+information, exclusive promotions, and seamless shopping experiences across Northern Malaysia.
+</p>
+
+<div class="about-stats">
+<div class="stat">
+<div class="number">10</div>
+<div class="label">Partner Malls & Hypermarkets</div>
+</div>
+
+<div class="stat">
+<div class="number">200+</div>
+<div class="label">Retail Stores</div>
+</div>
+
+<div class="stat">
+<div class="number">5M+</div>
+<div class="label">Monthly Visitors</div>
+</div>
+</div>
+</div>
+
+<div class="title-center">
+<div class="section-title">Our Partner Malls & Hypermarkets</div>
+</div>
+
+<div id="searchResultsMsg" class="search-results-msg"></div>
+<div class="mall-grid" id="mallGrid">
+
+<div class="card" data-mall-name="1st avenue">
+<img src="images/avenue1.jpg" alt="1st Avenue">
+<h3>1st Avenue</h3>
+<p>Modern mall in George Town with fashion & electronics.</p>
+<a href="1stav.html">EXPLORE</a>
+</div>
+
+<div class="card" data-mall-name="gurney paragon">
+<img src="images/gurney1.jpg" alt="Gurney Paragon">
+<h3>Gurney Paragon</h3>
+<p>Luxury brands + treasure book hunt..</p>
+<a href="gurney.html">EXPLORE</a>
+</div>
+
+<div class="card" data-mall-name="prangin mall">
+<img src="images/prangin1.jpg" alt="Prangin Mall">
+<h3>Prangin Mall</h3>
+<p>Affordable shopping in UNESCO zone.</p>
+<a href="prangin.html">EXPLORE</a>
+</div>
+
+<div class="card" data-mall-name="jaya grocer">
+<img src="images/jaya1.jpg" alt="Jaya Grocer">
+<h3>Jaya Grocer</h3>
+<p>Premium grocery & imported goods.</p>
+<a href="jaya.html">EXPLORE</a>
+</div>
+
+<div class="card" data-mall-name="mydin penang">
+<img src="images/mydin1.jpg" alt="Mydin Penang">
+<h3>Mydin Penang</h3>
+<p>Malaysia's largest hypermarket chain.</p>
+<a href="mydin.html">EXPLORE</a>
+</div>
+
+<div class="card" data-mall-name="central square">
+<img src="images/central1.jpg" alt="Central Square">
+<h3>Central Square</h3>
+<p>Sungai Petani's favourite mall.</p>
+<a href="central.html">EXPLORE</a>
+</div>
+
+<div class="card" data-mall-name="aman central">
+<img src="images/aman1.jpg" alt="Aman Central">
+<h3>Aman Central</h3>
+<p>Premier shopping destination in Alor Setar.</p>
+<a href="aman.html">EXPLORE</a>
+</div>
+
+<div class="card" data-mall-name="village mall">
+<img src="images/village1.jpg" alt="Village Mall">
+<h3>Village Mall</h3>
+<p>Community-focused family mall.</p>
+<a href="village.html">EXPLORE</a>
+</div>
+
+<div class="card" data-mall-name="cmart">
+<img src="images/cmart1.jpg" alt="CMart">
+<h3>CMart</h3>
+<p>Affordable daily necessities.</p>
+<a href="cmart.html">EXPLORE</a>
+</div>
+
+<div class="card" data-mall-name="amanjaya">
+<img src="images/amanjaya1.jpg" alt="Amanjaya">
+<h3>Amanjaya</h3>
+<p>Modern hypermarket with wide product range.</p>
+<a href="amanjaya.html">EXPLORE</a>
+</div>
+</div>
+
+<div class="btn-wrapper">
+<a href="#top" class="btn-top">BACK TO TOP</a>
+</div>
+
+<div class="company-info">
+<div class="company-info-grid">
+
+<div>
+<h3>&#127970; NorthernChoice Corporate</h3>
+<p>No. 88, Jalan Perdagangan,<br>08000 Sungai Petani, Kedah</p>
+<p>&#128222; +601-234 5678</p>
+</div>
+
+<div>
+<h3>&#128279; Quick Links</h3>
+<p><a href="home.html">Home</a></p>
+<p><a href="about.html">About Us</a></p>
+<p><a href="feedback.html">Feedback</a></p>
+<p><a href="group.html">Group Members</a></p>
+</div>
+
+<div>
+<h3>&#128336; Operating Hours</h3>
+<p>Monday - Friday: 10am - 6pm</p>
+<p>Saturday: 9am - 4pm</p>
+<p>Sunday: Closed</p>
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="disclaimer">
+<strong>DISCLAIMER</strong> : This website is NOT the official website of any mall or hypermarket.
+Developed for <strong>IML254</strong> &#8211; Educational purpose.
+Best viewed: Chrome / Firefox | 1280x720 & above | Last update: June 2026
+</div>
+
+<div class="footer">
+2026 NorthernChoice (Malls & Hypermarkets &#183; Kedah & Penang) | IML254 Group Project | Faculty of Information Management
+</div>
+
+
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', function() {
+// Animate cards on scroll
+const cards = document.querySelectorAll('.card');
+const observer = new IntersectionObserver((entries) => {
+entries.forEach((entry, index) => {
+if (entry.isIntersecting) {
+setTimeout(() => {
+entry.target.style.opacity = '1';
+entry.target.style.transform = 'translateY(0)';
+}, index * 100);
+}
+});
+}, { threshold: 0.1 });
+    
+cards.forEach((card, index) => {
+card.style.opacity = '0';
+card.style.transform = 'translateY(40px)';
+card.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+observer.observe(card);
+});
+    
+const stats = document.querySelectorAll('.stat');
+stats.forEach((stat, index) => {
+stat.style.opacity = '0';
+stat.style.transform = 'translateY(20px)';
+stat.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+setTimeout(() => {
+stat.style.opacity = '1';
+stat.style.transform = 'translateY(0)';
+}, 300 + (index * 200));
+});
+});
+
+function searchMalls() {
+var input = document.getElementById('searchInput');
+var filter = input.value.toLowerCase().trim();
+var cards = document.querySelectorAll('#mallGrid .card');
+var msgDiv = document.getElementById('searchResultsMsg');
+var cardCount = 0;
+    
+if (filter === "") {
+cards.forEach(function(card) {
+card.classList.remove('hide-item');
+card.style.opacity = '1';
+card.style.transform = 'translateY(0)';
+});
+msgDiv.style.display = 'none';
+return;
+}
+    
+cards.forEach(function(card) {
+var name = card.getAttribute('data-mall-name');
+if (name && name.indexOf(filter) !== -1) {
+card.classList.remove('hide-item');
+card.style.opacity = '1';
+card.style.transform = 'translateY(0)';
+cardCount++;
+} else {
+card.classList.add('hide-item');
+}
+});
+    
+if (cardCount === 0) {
+msgDiv.innerHTML = '&#128269; No mall found for: "<strong>' + filter + '</strong>" - Try another keyword.';
+msgDiv.style.display = 'block';
+} else {
+msgDiv.innerHTML = '&#128269; Showing <strong>' + cardCount + '</strong> mall(s) for: "<strong>' + filter + '</strong>"';
+msgDiv.style.display = 'block';
+}
+}
+
+document.getElementById('searchInput').addEventListener('keypress', function(e) {
+if (e.key === 'Enter') {
+searchMalls();
+}
+});
+
+document.querySelectorAll('.btn-top, a[href="#top"]').forEach(function(link) {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+window.scrollTo({
+top: 0,
+behavior: 'smooth'
+});
+});
+});
+</script>
+
+</body>
+</html>

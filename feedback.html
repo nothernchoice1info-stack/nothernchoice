@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Feedback - NorthernChoice</title>
+<meta charset="UTF-8">
+<meta name="author" content="IML254 Group Project">
+<meta name="description" content="NorthernChoice - Malls & Hypermarkets in Kedah and Penang - Feedback Form">
+<meta name="keywords" content="NorthernChoice, malls, hypermarkets, Kedah, Penang, shopping, Malaysia">
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+<div class="navbar">
+<div class="nav-brand">
+<span>NORTHERN<span class="highlight">CHOICE</span></span>
+</div>
+
+<div class="nav-links">
+<a href="home.html">HOME</a>
+<a href="about.html">ABOUT US</a>
+
+<div class="dropdown">
+<a class="dropbtn">PENANG MALLS</a>
+<div class="dropdown-content">
+<a href="1stav.html">1st Avenue</a>
+<a href="prangin.html">Prangin Mall</a>
+<a href="gurney.html">Gurney Paragon Mall</a>
+<a href="jaya.html">Jaya Grocer</a>
+<a href="mydin.html">Mydin Penang</a>
+</div>
+</div>
+
+<div class="dropdown">
+<a class="dropbtn">KEDAH MALLS</a>
+<div class="dropdown-content">
+<a href="central.html">Central Square</a>
+<a href="aman.html">Aman Central</a>
+<a href="village.html">Village Mall</a>
+<a href="cmart.html">CMart</a>
+<a href="amanjaya.html">Amanjaya</a>
+</div>
+</div>
+
+<a href="feedback.html">FEEDBACK</a>
+<a href="group.html">GROUP MEMBERS</a>
+</div>
+</div>
+
+<div id="container" class="fade-in">
+<div id="header">
+<h1>Visitor Feedback Form</h1>
+<marquee behavior="scroll" direction="left" scrollamount="4" style="color:#999; font-weight:300; font-size:15px;">
+Help us improve your shopping experience at NorthernChoice malls & hypermarkets!
+</marquee>
+</div>
+
+<div id="content">
+<h2>Share Your Shopping Experience</h2>
+
+<div id="submissionSuccess" class="submission-success">
+&#10004; Thank you for your feedback! We appreciate your input.
+</div>
+
+<form id="feedbackForm" onsubmit="return handleSubmit(event)">
+
+<div class="form-group">
+<label><b>Full Name</b><span class="required">*</span></label>
+<input type="text" name="fullname" id="fullname" required>
+
+<div id="fullnameError" class="error-message">Please enter your full name.</div>
+
+<br><br>
+
+<label><b>Which mall did you visit?</b><span class="required">*</span></label>
+<select name="Mall" id="mall" required>
+<option value="">Select a mall...</option>
+<option value="1st Avenue">1st Avenue</option>
+<option value="Prangin Mall">Prangin Mall</option>
+<option value="Jaya Grocer">Jaya Grocer</option>
+<option value="Mydin Penang">Mydin Penang</option>
+<option value="Gurney Paragon">Gurney Paragon</option>
+<option value="Central Square">Central Square</option>
+<option value="Aman Central">Aman Central</option>
+<option value="CMart">CMart</option>
+<option value="Lotus">Lotus</option>
+<option value="Village Mall">Village Mall</option>
+</select>
+
+<div id="mallError" class="error-message">Please select a mall.</div>
+
+<br><br>
+
+<label><b>Rating</b><span class="required">*</span></label>
+<div class="rating" id="ratingGroup">
+<label><input type="radio" name="Rating" value="Excellent" required> ⭐ Excellent</label>
+<label><input type="radio" name="Rating" value="Good"> ⭐ Good</label>
+<label><input type="radio" name="Rating" value="Average"> ⭐ Average</label>
+<label><input type="radio" name="Rating" value="Poor"> ⭐ Poor</label>
+</div>
+
+<div id="ratingError" class="error-message">Please select a rating.</div>
+
+<br><br>
+
+<label><b>What did you like? (Select all that apply)</b></label>
+<div class="checkbox-group">
+<label><input type="checkbox" name="Likes" value="Cleanliness"> Cleanliness</label>
+<label><input type="checkbox" name="Likes" value="Variety of stores"> Variety of stores</label>
+<label><input type="checkbox" name="Likes" value="Affordable pricing"> Affordable pricing</label>
+<label><input type="checkbox" name="Likes" value="Easy parking"> Easy parking</label>
+<label><input type="checkbox" name="Likes" value="Food options"> Food options</label>
+<label><input type="checkbox" name="Likes" value="Security"> Security</label>
+</div>
+
+<br><br>
+
+<label><b>Comments / Suggestions</b></label>
+<textarea name="Comments" id="comments" rows="6" placeholder="Tell us about your experience..."></textarea>
+</div>
+
+<div>
+<button type="submit" class="btn-submit">Submit Feedback</button>
+<button type="reset" class="btn-reset">Clear</button>
+</div>
+
+</form>
+</div>
+</div>
+
+<div class="disclaimer">
+<strong>DISCLAIMER</strong> : This website is NOT the official website of any mall or hypermarket.
+Developed for <strong>IML254</strong> &#8211; Educational purpose.
+Best viewed: Chrome / Firefox | 1280x720 & above | Last update: June 2026
+</div>
+
+<div class="footer">
+2026 NorthernChoice (Malls & Hypermarkets &#183; Kedah & Penang) | IML254 Group Project | Faculty of Information Management
+</div>
+
+
+<script>
+document.getElementById('fullname').addEventListener('input', function() {
+const errorEl = document.getElementById('fullnameError');
+this.classList.remove('error');
+errorEl.classList.remove('show');
+});
+
+document.getElementById('mall').addEventListener('change', function() {
+const errorEl = document.getElementById('mallError');
+this.classList.remove('error');
+errorEl.classList.remove('show');
+});
+
+document.querySelectorAll('input[name="Rating"]').forEach(function(radio) {
+radio.addEventListener('change', function() {
+const errorEl = document.getElementById('ratingError');
+errorEl.classList.remove('show');
+});
+});
+
+function handleSubmit(event) {
+event.preventDefault();
+
+let isValid = true;
+
+const fullname = document.getElementById('fullname');
+const fullnameError = document.getElementById('fullnameError');
+if (fullname.value.trim() === '') {
+fullname.classList.add('error');
+fullnameError.classList.add('show');
+isValid = false;
+} else {
+fullname.classList.remove('error');
+fullnameError.classList.remove('show');
+}
+
+const mall = document.getElementById('mall');
+const mallError = document.getElementById('mallError');
+if (mall.value === '') {
+mall.classList.add('error');
+mallError.classList.add('show');
+isValid = false;
+} else {
+mall.classList.remove('error');
+mallError.classList.remove('show');
+}
+
+const ratingSelected = document.querySelector('input[name="Rating"]:checked');
+const ratingError = document.getElementById('ratingError');
+if (!ratingSelected) {
+ratingError.classList.add('show');
+isValid = false;
+} else {
+ratingError.classList.remove('show');
+}
+
+if (!isValid) {
+return false;
+}
+
+const name = fullname.value.trim();
+const mallValue = mall.value;
+const rating = ratingSelected.value;
+
+const likesChecked = document.querySelectorAll('input[name="Likes"]:checked');
+const likes = Array.from(likesChecked).map(cb => cb.value).join(', ') || 'None selected';
+
+const comments = document.getElementById('comments').value.trim() || 'No comments provided.';
+
+const subject = encodeURIComponent('Feedback from NorthernChoice Visitor');
+const body = encodeURIComponent(
+'Name: ' + name + '\n' +
+'Mall Visited: ' + mallValue + '\n' +
+'Rating: ' + rating + '\n' +
+'Likes: ' + likes + '\n' +
+'Comments/Suggestions: ' + comments + '\n\n' +
+'---\n' +
+'Submitted via NorthernChoice Feedback Form'
+);
+
+const mailtoLink = 'mailto:northernchoice1info@gmail.com?subject=' + subject + '&body=' + body;
+
+window.open(mailtoLink, '_self');
+
+const successDiv = document.getElementById('submissionSuccess');
+successDiv.classList.add('show');
+
+setTimeout(function() {
+document.getElementById('feedbackForm').reset();
+
+setTimeout(function() {
+successDiv.classList.remove('show');
+}, 5000);
+}, 2000);
+
+return false;
+}
+</script>
+
+</body>
+</html>
